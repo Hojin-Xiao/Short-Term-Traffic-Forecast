@@ -1,0 +1,577 @@
+------------ Options -------------
+adj_file: ./data/CA/adj.npy
+batch_size: 16
+cuda: 0
+dow: 7
+dow_dims: 32
+factors: 8
+input_dims: 64
+input_len: 5
+layers: 5
+learning_rate: 0.002
+log_file: C:/Columbia_University/Research/Contextual Data Collection using Python/ST Models/Spatial-Temporal Benchmark/Models/greece_log.txt
+max_epoch: 100
+meta_file: C:/Columbia_University/Research/Contextual Data Collection using Python/ST Models/Spatial-Temporal Benchmark/Models/Overall Dataset/meta_Greece.csv
+model_file: C:/Columbia_University/Research/Contextual Data Collection using Python/ST Models/Spatial-Temporal Benchmark/Models/greece_model.pt
+node_dims: 32
+node_num: 393
+output_len: 4
+recur_times: 8
+seed: 1111
+spa_patchnum: 256
+spa_patchsize: 3
+tem_patchnum: 1
+tem_patchsize: 5
+test_ratio: 0.2
+tod: 17280
+tod_dims: 32
+traffic_file: C:/Columbia_University/Research/Contextual Data Collection using Python/ST Models/Spatial-Temporal Benchmark/Models/Overall Dataset/traffic-Greece.npz
+train_ratio: 0.6
+val_ratio: 0.2
+weight_decay: 0.0001
+-------------- End ----------------
+
+------------ Loading Data -------------
+Shape of data: (176, 393, 1)
+Shape of locations: (2, 393)
+Shape of Train: (98, 4, 393, 1)
+Shape of Validation: (27, 4, 393, 1)
+Shape of Test: (27, 4, 393, 1)
+Mean: 4.782476855169549 & Std: 7.744360281886594
+------------ End -------------
+
+======================TRAIN MODE======================
+epoch 1, lr 0.002000, loss 18.8772, time 7.8 sec
+step 1, mae: 9.0846, rmse: 11.5113, wmape: 1.3541
+step 2, mae: 21.2349, rmse: 21.9783, wmape: 3.1440
+step 3, mae: 20.1681, rmse: 21.1472, wmape: 2.9678
+step 4, mae: 4.4660, rmse: 7.7824, wmape: 0.6524
+average, mae: 13.7556, rmse: 16.7665, wmape: 2.0302
+epoch 2, lr 0.001000, loss 9.4853, time 6.8 sec
+step 1, mae: 4.8828, rmse: 6.3654, wmape: 0.7278
+step 2, mae: 4.0759, rmse: 6.1414, wmape: 0.6035
+step 3, mae: 4.5907, rmse: 6.6505, wmape: 0.6755
+step 4, mae: 5.1299, rmse: 6.0609, wmape: 0.7494
+average, mae: 4.6684, rmse: 6.3092, wmape: 0.6890
+epoch 3, lr 0.001000, loss 5.4676, time 6.3 sec
+step 1, mae: 4.5750, rmse: 5.5852, wmape: 0.6819
+step 2, mae: 3.6391, rmse: 4.6237, wmape: 0.5388
+step 3, mae: 3.2217, rmse: 5.2673, wmape: 0.4741
+step 4, mae: 4.0218, rmse: 5.2883, wmape: 0.5875
+average, mae: 3.8669, rmse: 5.2034, wmape: 0.5707
+epoch 4, lr 0.001000, loss 3.7648, time 6.5 sec
+step 1, mae: 2.5525, rmse: 4.2318, wmape: 0.3804
+step 2, mae: 2.7657, rmse: 3.9201, wmape: 0.4095
+step 3, mae: 2.9438, rmse: 4.7770, wmape: 0.4332
+step 4, mae: 3.1868, rmse: 5.2138, wmape: 0.4655
+average, mae: 2.8597, rmse: 4.5584, wmape: 0.4221
+epoch 5, lr 0.001000, loss 3.3402, time 6.5 sec
+step 1, mae: 2.0527, rmse: 3.4305, wmape: 0.3060
+step 2, mae: 2.6197, rmse: 3.9684, wmape: 0.3879
+step 3, mae: 3.2722, rmse: 4.9366, wmape: 0.4815
+step 4, mae: 3.0761, rmse: 4.9971, wmape: 0.4493
+average, mae: 2.7508, rmse: 4.3770, wmape: 0.4060
+epoch 6, lr 0.001000, loss 2.8584, time 6.6 sec
+step 1, mae: 1.8673, rmse: 3.0773, wmape: 0.2783
+step 2, mae: 2.1776, rmse: 3.4831, wmape: 0.3224
+step 3, mae: 3.7462, rmse: 5.1078, wmape: 0.5513
+step 4, mae: 3.4022, rmse: 4.6649, wmape: 0.4970
+average, mae: 2.7911, rmse: 4.1598, wmape: 0.4119
+[EarlyStop] no improvement for 1/15 epochs
+epoch 7, lr 0.001000, loss 2.6216, time 6.7 sec
+step 1, mae: 2.9334, rmse: 3.6239, wmape: 0.4372
+step 2, mae: 2.2754, rmse: 3.3919, wmape: 0.3369
+step 3, mae: 2.7539, rmse: 4.0901, wmape: 0.4052
+step 4, mae: 3.0342, rmse: 4.4227, wmape: 0.4432
+average, mae: 2.7483, rmse: 3.8991, wmape: 0.4056
+epoch 8, lr 0.001000, loss 2.5266, time 9.3 sec
+step 1, mae: 2.1238, rmse: 2.8388, wmape: 0.3166
+step 2, mae: 1.9604, rmse: 3.1614, wmape: 0.2902
+step 3, mae: 2.4029, rmse: 3.9269, wmape: 0.3536
+step 4, mae: 2.8240, rmse: 4.3773, wmape: 0.4125
+average, mae: 2.3248, rmse: 3.6212, wmape: 0.3431
+epoch 9, lr 0.001000, loss 2.2968, time 10.8 sec
+step 1, mae: 1.3231, rmse: 2.1205, wmape: 0.1972
+step 2, mae: 2.8816, rmse: 3.6572, wmape: 0.4266
+step 3, mae: 2.6308, rmse: 3.9031, wmape: 0.3871
+step 4, mae: 2.6098, rmse: 4.2355, wmape: 0.3812
+average, mae: 2.3570, rmse: 3.5653, wmape: 0.3479
+[EarlyStop] no improvement for 1/15 epochs
+epoch 10, lr 0.001000, loss 2.1192, time 10.5 sec
+step 1, mae: 1.8422, rmse: 2.4272, wmape: 0.2746
+step 2, mae: 2.8481, rmse: 3.7324, wmape: 0.4217
+step 3, mae: 3.1475, rmse: 4.3371, wmape: 0.4632
+step 4, mae: 2.6915, rmse: 4.2362, wmape: 0.3932
+average, mae: 2.6289, rmse: 3.7544, wmape: 0.3880
+[EarlyStop] no improvement for 2/15 epochs
+epoch 11, lr 0.001000, loss 2.2606, time 11.1 sec
+step 1, mae: 1.4015, rmse: 2.2456, wmape: 0.2089
+step 2, mae: 2.0917, rmse: 3.2626, wmape: 0.3097
+step 3, mae: 2.3956, rmse: 3.7040, wmape: 0.3525
+step 4, mae: 2.6890, rmse: 4.1301, wmape: 0.3928
+average, mae: 2.1395, rmse: 3.4014, wmape: 0.3158
+epoch 12, lr 0.001000, loss 2.0143, time 11.2 sec
+step 1, mae: 1.3404, rmse: 1.9873, wmape: 0.1998
+step 2, mae: 1.9391, rmse: 2.7804, wmape: 0.2871
+step 3, mae: 2.1928, rmse: 3.5544, wmape: 0.3227
+step 4, mae: 2.4755, rmse: 4.0428, wmape: 0.3616
+average, mae: 1.9826, rmse: 3.1804, wmape: 0.2926
+epoch 13, lr 0.001000, loss 1.9088, time 10.9 sec
+step 1, mae: 1.1316, rmse: 1.7362, wmape: 0.1687
+step 2, mae: 1.7607, rmse: 2.7385, wmape: 0.2607
+step 3, mae: 2.2041, rmse: 3.5667, wmape: 0.3243
+step 4, mae: 2.6921, rmse: 4.2165, wmape: 0.3933
+average, mae: 1.9411, rmse: 3.1929, wmape: 0.2865
+epoch 14, lr 0.001000, loss 1.8808, time 11.1 sec
+step 1, mae: 1.2677, rmse: 1.8990, wmape: 0.1889
+step 2, mae: 1.6976, rmse: 2.7045, wmape: 0.2513
+step 3, mae: 2.2387, rmse: 3.6363, wmape: 0.3294
+step 4, mae: 2.7669, rmse: 4.1364, wmape: 0.4042
+average, mae: 1.9868, rmse: 3.2029, wmape: 0.2932
+[EarlyStop] no improvement for 1/15 epochs
+epoch 15, lr 0.001000, loss 1.8810, time 10.6 sec
+step 1, mae: 1.4979, rmse: 2.3771, wmape: 0.2233
+step 2, mae: 2.0261, rmse: 3.1171, wmape: 0.3000
+step 3, mae: 2.3945, rmse: 3.6576, wmape: 0.3524
+step 4, mae: 2.5496, rmse: 4.2679, wmape: 0.3724
+average, mae: 2.1129, rmse: 3.4192, wmape: 0.3118
+[EarlyStop] no improvement for 2/15 epochs
+epoch 16, lr 0.001000, loss 1.9819, time 11.2 sec
+step 1, mae: 1.3347, rmse: 2.0917, wmape: 0.1989
+step 2, mae: 1.8556, rmse: 2.7155, wmape: 0.2747
+step 3, mae: 2.5489, rmse: 3.5808, wmape: 0.3751
+step 4, mae: 2.4979, rmse: 4.1137, wmape: 0.3649
+average, mae: 2.0543, rmse: 3.2129, wmape: 0.3032
+[EarlyStop] no improvement for 3/15 epochs
+epoch 17, lr 0.001000, loss 1.8747, time 10.5 sec
+step 1, mae: 1.2238, rmse: 1.8361, wmape: 0.1824
+step 2, mae: 1.8153, rmse: 2.8199, wmape: 0.2688
+step 3, mae: 2.4485, rmse: 3.8214, wmape: 0.3603
+step 4, mae: 2.4914, rmse: 4.0906, wmape: 0.3639
+average, mae: 1.9895, rmse: 3.2573, wmape: 0.2936
+[EarlyStop] no improvement for 4/15 epochs
+epoch 18, lr 0.001000, loss 1.8160, time 11.1 sec
+step 1, mae: 1.3529, rmse: 1.9303, wmape: 0.2017
+step 2, mae: 1.7165, rmse: 2.7361, wmape: 0.2541
+step 3, mae: 2.0885, rmse: 3.3201, wmape: 0.3073
+step 4, mae: 2.4820, rmse: 3.8631, wmape: 0.3626
+average, mae: 1.9055, rmse: 3.0407, wmape: 0.2812
+epoch 19, lr 0.001000, loss 1.7812, time 11.0 sec
+step 1, mae: 1.1789, rmse: 1.8450, wmape: 0.1757
+step 2, mae: 1.7617, rmse: 2.6075, wmape: 0.2608
+step 3, mae: 2.0906, rmse: 3.3216, wmape: 0.3076
+step 4, mae: 2.4326, rmse: 3.8758, wmape: 0.3553
+average, mae: 1.8611, rmse: 3.0030, wmape: 0.2747
+epoch 20, lr 0.001000, loss 1.7953, time 10.3 sec
+step 1, mae: 1.2849, rmse: 1.9484, wmape: 0.1915
+step 2, mae: 1.6891, rmse: 2.6644, wmape: 0.2501
+step 3, mae: 2.1385, rmse: 3.2811, wmape: 0.3147
+step 4, mae: 2.4356, rmse: 3.9561, wmape: 0.3558
+average, mae: 1.8824, rmse: 3.0466, wmape: 0.2778
+[EarlyStop] no improvement for 1/15 epochs
+epoch 21, lr 0.001000, loss 1.7499, time 10.2 sec
+step 1, mae: 1.2676, rmse: 1.8155, wmape: 0.1889
+step 2, mae: 1.6783, rmse: 2.6014, wmape: 0.2485
+step 3, mae: 2.0434, rmse: 3.2770, wmape: 0.3007
+step 4, mae: 2.3544, rmse: 3.8146, wmape: 0.3439
+average, mae: 1.8316, rmse: 2.9654, wmape: 0.2703
+epoch 22, lr 0.001000, loss 1.7058, time 10.4 sec
+step 1, mae: 1.2546, rmse: 1.8276, wmape: 0.1870
+step 2, mae: 1.6243, rmse: 2.5933, wmape: 0.2405
+step 3, mae: 2.0448, rmse: 3.3168, wmape: 0.3009
+step 4, mae: 2.4229, rmse: 3.8016, wmape: 0.3539
+average, mae: 1.8320, rmse: 2.9724, wmape: 0.2704
+[EarlyStop] no improvement for 1/15 epochs
+epoch 23, lr 0.001000, loss 1.6993, time 10.4 sec
+step 1, mae: 1.1102, rmse: 1.6741, wmape: 0.1655
+step 2, mae: 1.6916, rmse: 2.5447, wmape: 0.2505
+step 3, mae: 2.0409, rmse: 3.1955, wmape: 0.3003
+step 4, mae: 2.3266, rmse: 3.7411, wmape: 0.3399
+average, mae: 1.7876, rmse: 2.8857, wmape: 0.2638
+epoch 24, lr 0.001000, loss 1.6549, time 10.6 sec
+step 1, mae: 1.0531, rmse: 1.6229, wmape: 0.1570
+step 2, mae: 1.6329, rmse: 2.5036, wmape: 0.2418
+step 3, mae: 1.9846, rmse: 3.1759, wmape: 0.2920
+step 4, mae: 2.2972, rmse: 3.7075, wmape: 0.3356
+average, mae: 1.7371, rmse: 2.8530, wmape: 0.2564
+epoch 25, lr 0.001000, loss 1.6405, time 10.9 sec
+step 1, mae: 1.0648, rmse: 1.5748, wmape: 0.1587
+step 2, mae: 1.6396, rmse: 2.5582, wmape: 0.2428
+step 3, mae: 2.0187, rmse: 3.2120, wmape: 0.2971
+step 4, mae: 2.2886, rmse: 3.6546, wmape: 0.3343
+average, mae: 1.7481, rmse: 2.8515, wmape: 0.2580
+[EarlyStop] no improvement for 1/15 epochs
+epoch 26, lr 0.001000, loss 1.6316, time 10.4 sec
+step 1, mae: 1.0317, rmse: 1.5682, wmape: 0.1538
+step 2, mae: 1.6155, rmse: 2.5292, wmape: 0.2392
+step 3, mae: 1.9885, rmse: 3.1721, wmape: 0.2926
+step 4, mae: 2.3378, rmse: 3.6598, wmape: 0.3415
+average, mae: 1.7383, rmse: 2.8346, wmape: 0.2565
+[EarlyStop] no improvement for 2/15 epochs
+epoch 27, lr 0.001000, loss 1.6350, time 10.7 sec
+step 1, mae: 1.1491, rmse: 1.7436, wmape: 0.1713
+step 2, mae: 1.6093, rmse: 2.5438, wmape: 0.2383
+step 3, mae: 2.0695, rmse: 3.2543, wmape: 0.3045
+step 4, mae: 2.2892, rmse: 3.6957, wmape: 0.3344
+average, mae: 1.7747, rmse: 2.8979, wmape: 0.2619
+[EarlyStop] no improvement for 3/15 epochs
+epoch 28, lr 0.001000, loss 1.6252, time 11.0 sec
+step 1, mae: 1.1084, rmse: 1.6186, wmape: 0.1652
+step 2, mae: 1.6018, rmse: 2.5125, wmape: 0.2372
+step 3, mae: 2.3581, rmse: 3.3221, wmape: 0.3470
+step 4, mae: 2.2801, rmse: 3.6722, wmape: 0.3331
+average, mae: 1.8321, rmse: 2.8843, wmape: 0.2704
+[EarlyStop] no improvement for 4/15 epochs
+epoch 29, lr 0.001000, loss 1.6593, time 10.6 sec
+step 1, mae: 1.0776, rmse: 1.5957, wmape: 0.1606
+step 2, mae: 1.6016, rmse: 2.4739, wmape: 0.2371
+step 3, mae: 2.0517, rmse: 3.1948, wmape: 0.3019
+step 4, mae: 2.2763, rmse: 3.6879, wmape: 0.3325
+average, mae: 1.7470, rmse: 2.8415, wmape: 0.2578
+[EarlyStop] no improvement for 5/15 epochs
+epoch 30, lr 0.001000, loss 1.5805, time 10.5 sec
+step 1, mae: 1.0666, rmse: 1.5869, wmape: 0.1590
+step 2, mae: 1.5993, rmse: 2.4973, wmape: 0.2368
+step 3, mae: 2.0617, rmse: 3.2368, wmape: 0.3034
+step 4, mae: 2.2947, rmse: 3.6898, wmape: 0.3352
+average, mae: 1.7507, rmse: 2.8578, wmape: 0.2584
+[EarlyStop] no improvement for 6/15 epochs
+epoch 31, lr 0.001000, loss 1.5814, time 10.0 sec
+step 1, mae: 1.0164, rmse: 1.5622, wmape: 0.1515
+step 2, mae: 1.6385, rmse: 2.5557, wmape: 0.2426
+step 3, mae: 2.1933, rmse: 3.2942, wmape: 0.3227
+step 4, mae: 2.3718, rmse: 3.7813, wmape: 0.3465
+average, mae: 1.7995, rmse: 2.9126, wmape: 0.2656
+[EarlyStop] no improvement for 7/15 epochs
+epoch 32, lr 0.001000, loss 1.6120, time 10.1 sec
+step 1, mae: 1.1066, rmse: 1.6924, wmape: 0.1649
+step 2, mae: 1.7159, rmse: 2.6722, wmape: 0.2541
+step 3, mae: 2.0167, rmse: 3.2362, wmape: 0.2968
+step 4, mae: 2.3316, rmse: 3.7800, wmape: 0.3406
+average, mae: 1.7880, rmse: 2.9406, wmape: 0.2639
+[EarlyStop] no improvement for 8/15 epochs
+epoch 33, lr 0.001000, loss 1.5643, time 10.7 sec
+step 1, mae: 1.0216, rmse: 1.5686, wmape: 0.1523
+step 2, mae: 1.6285, rmse: 2.4976, wmape: 0.2411
+step 3, mae: 2.0047, rmse: 3.2028, wmape: 0.2950
+step 4, mae: 2.2877, rmse: 3.6739, wmape: 0.3342
+average, mae: 1.7307, rmse: 2.8407, wmape: 0.2554
+epoch 34, lr 0.001000, loss 1.5481, time 10.7 sec
+step 1, mae: 1.1657, rmse: 1.8136, wmape: 0.1738
+step 2, mae: 1.6531, rmse: 2.6202, wmape: 0.2448
+step 3, mae: 2.0092, rmse: 3.2297, wmape: 0.2957
+step 4, mae: 2.3436, rmse: 3.7886, wmape: 0.3423
+average, mae: 1.7883, rmse: 2.9481, wmape: 0.2639
+[EarlyStop] no improvement for 1/15 epochs
+epoch 35, lr 0.001000, loss 1.5467, time 10.9 sec
+step 1, mae: 1.0368, rmse: 1.5775, wmape: 0.1545
+step 2, mae: 1.6186, rmse: 2.4932, wmape: 0.2397
+step 3, mae: 2.0284, rmse: 3.2293, wmape: 0.2985
+step 4, mae: 2.3032, rmse: 3.7498, wmape: 0.3364
+average, mae: 1.7418, rmse: 2.8727, wmape: 0.2571
+[EarlyStop] no improvement for 2/15 epochs
+epoch 36, lr 0.000500, loss 1.4917, time 10.3 sec
+step 1, mae: 1.0773, rmse: 1.6727, wmape: 0.1606
+step 2, mae: 1.5761, rmse: 2.4978, wmape: 0.2334
+step 3, mae: 1.9935, rmse: 3.1939, wmape: 0.2933
+step 4, mae: 2.2598, rmse: 3.6716, wmape: 0.3301
+average, mae: 1.7220, rmse: 2.8526, wmape: 0.2541
+epoch 37, lr 0.000500, loss 1.4911, time 10.9 sec
+step 1, mae: 1.0161, rmse: 1.5605, wmape: 0.1515
+step 2, mae: 1.6156, rmse: 2.5070, wmape: 0.2392
+step 3, mae: 2.0355, rmse: 3.2445, wmape: 0.2995
+step 4, mae: 2.3065, rmse: 3.7429, wmape: 0.3369
+average, mae: 1.7384, rmse: 2.8754, wmape: 0.2566
+[EarlyStop] no improvement for 1/15 epochs
+epoch 38, lr 0.000500, loss 1.4778, time 10.9 sec
+step 1, mae: 1.0096, rmse: 1.5533, wmape: 0.1505
+step 2, mae: 1.6013, rmse: 2.5080, wmape: 0.2371
+step 3, mae: 2.0323, rmse: 3.2682, wmape: 0.2991
+step 4, mae: 2.3306, rmse: 3.8084, wmape: 0.3404
+average, mae: 1.7382, rmse: 2.9024, wmape: 0.2565
+[EarlyStop] no improvement for 2/15 epochs
+epoch 39, lr 0.000500, loss 1.4770, time 10.7 sec
+step 1, mae: 1.0172, rmse: 1.5682, wmape: 0.1516
+step 2, mae: 1.5853, rmse: 2.5177, wmape: 0.2347
+step 3, mae: 2.0020, rmse: 3.2280, wmape: 0.2946
+step 4, mae: 2.2826, rmse: 3.7285, wmape: 0.3334
+average, mae: 1.7168, rmse: 2.8696, wmape: 0.2534
+epoch 40, lr 0.000500, loss 1.4621, time 10.6 sec
+step 1, mae: 1.0064, rmse: 1.5355, wmape: 0.1500
+step 2, mae: 1.5892, rmse: 2.4948, wmape: 0.2353
+step 3, mae: 2.0130, rmse: 3.2148, wmape: 0.2962
+step 4, mae: 2.2932, rmse: 3.7669, wmape: 0.3350
+average, mae: 1.7204, rmse: 2.8688, wmape: 0.2539
+[EarlyStop] no improvement for 1/15 epochs
+epoch 41, lr 0.000250, loss 1.4526, time 10.5 sec
+step 1, mae: 0.9826, rmse: 1.5215, wmape: 0.1465
+step 2, mae: 1.5733, rmse: 2.4803, wmape: 0.2329
+step 3, mae: 1.9929, rmse: 3.2000, wmape: 0.2933
+step 4, mae: 2.2731, rmse: 3.7158, wmape: 0.3320
+average, mae: 1.7004, rmse: 2.8431, wmape: 0.2510
+epoch 42, lr 0.000250, loss 1.4364, time 10.6 sec
+step 1, mae: 0.9923, rmse: 1.5396, wmape: 0.1479
+step 2, mae: 1.5828, rmse: 2.4987, wmape: 0.2344
+step 3, mae: 2.0031, rmse: 3.2133, wmape: 0.2948
+step 4, mae: 2.2873, rmse: 3.7290, wmape: 0.3341
+average, mae: 1.7113, rmse: 2.8576, wmape: 0.2526
+[EarlyStop] no improvement for 1/15 epochs
+epoch 43, lr 0.000250, loss 1.4403, time 10.9 sec
+step 1, mae: 0.9870, rmse: 1.5345, wmape: 0.1471
+step 2, mae: 1.5775, rmse: 2.4897, wmape: 0.2336
+step 3, mae: 2.0087, rmse: 3.2304, wmape: 0.2956
+step 4, mae: 2.2923, rmse: 3.7538, wmape: 0.3348
+average, mae: 1.7112, rmse: 2.8676, wmape: 0.2526
+[EarlyStop] no improvement for 2/15 epochs
+epoch 44, lr 0.000250, loss 1.4448, time 10.7 sec
+step 1, mae: 0.9918, rmse: 1.5264, wmape: 0.1478
+step 2, mae: 1.5937, rmse: 2.5069, wmape: 0.2360
+step 3, mae: 2.0246, rmse: 3.2733, wmape: 0.2979
+step 4, mae: 2.3095, rmse: 3.7941, wmape: 0.3374
+average, mae: 1.7247, rmse: 2.8954, wmape: 0.2545
+[EarlyStop] no improvement for 3/15 epochs
+epoch 45, lr 0.000250, loss 1.4387, time 10.8 sec
+step 1, mae: 1.0041, rmse: 1.5301, wmape: 0.1497
+step 2, mae: 1.5907, rmse: 2.5046, wmape: 0.2355
+step 3, mae: 2.0060, rmse: 3.2313, wmape: 0.2952
+step 4, mae: 2.2889, rmse: 3.7521, wmape: 0.3344
+average, mae: 1.7174, rmse: 2.8700, wmape: 0.2535
+[EarlyStop] no improvement for 4/15 epochs
+epoch 46, lr 0.000250, loss 1.4367, time 10.5 sec
+step 1, mae: 0.9937, rmse: 1.5327, wmape: 0.1481
+step 2, mae: 1.5788, rmse: 2.4972, wmape: 0.2338
+step 3, mae: 2.0129, rmse: 3.2411, wmape: 0.2962
+step 4, mae: 2.2805, rmse: 3.7292, wmape: 0.3331
+average, mae: 1.7114, rmse: 2.8641, wmape: 0.2526
+[EarlyStop] no improvement for 5/15 epochs
+epoch 47, lr 0.000250, loss 1.4344, time 10.8 sec
+step 1, mae: 1.0203, rmse: 1.5658, wmape: 0.1521
+step 2, mae: 1.5949, rmse: 2.5209, wmape: 0.2361
+step 3, mae: 2.0090, rmse: 3.2425, wmape: 0.2956
+step 4, mae: 2.2764, rmse: 3.7311, wmape: 0.3325
+average, mae: 1.7202, rmse: 2.8749, wmape: 0.2539
+[EarlyStop] no improvement for 6/15 epochs
+epoch 48, lr 0.000250, loss 1.4397, time 10.4 sec
+step 1, mae: 0.9812, rmse: 1.5267, wmape: 0.1463
+step 2, mae: 1.5809, rmse: 2.4925, wmape: 0.2341
+step 3, mae: 2.0054, rmse: 3.2167, wmape: 0.2951
+step 4, mae: 2.2669, rmse: 3.7096, wmape: 0.3311
+average, mae: 1.7035, rmse: 2.8491, wmape: 0.2514
+[EarlyStop] no improvement for 7/15 epochs
+epoch 49, lr 0.000250, loss 1.4298, time 10.6 sec
+step 1, mae: 0.9825, rmse: 1.5334, wmape: 0.1464
+step 2, mae: 1.5766, rmse: 2.4822, wmape: 0.2334
+step 3, mae: 1.9949, rmse: 3.2100, wmape: 0.2936
+step 4, mae: 2.2651, rmse: 3.7174, wmape: 0.3309
+average, mae: 1.6997, rmse: 2.8484, wmape: 0.2509
+epoch 50, lr 0.000250, loss 1.4151, time 10.7 sec
+step 1, mae: 0.9957, rmse: 1.5343, wmape: 0.1484
+step 2, mae: 1.5973, rmse: 2.5163, wmape: 0.2365
+step 3, mae: 2.0237, rmse: 3.2666, wmape: 0.2978
+step 4, mae: 2.3294, rmse: 3.8373, wmape: 0.3403
+average, mae: 1.7313, rmse: 2.9106, wmape: 0.2555
+[EarlyStop] no improvement for 1/15 epochs
+epoch 51, lr 0.000250, loss 1.4124, time 10.7 sec
+step 1, mae: 0.9733, rmse: 1.5100, wmape: 0.1451
+step 2, mae: 1.5693, rmse: 2.4785, wmape: 0.2323
+step 3, mae: 1.9941, rmse: 3.2120, wmape: 0.2934
+step 4, mae: 2.2752, rmse: 3.7283, wmape: 0.3324
+average, mae: 1.6979, rmse: 2.8485, wmape: 0.2506
+epoch 52, lr 0.000250, loss 1.4229, time 10.3 sec
+step 1, mae: 0.9919, rmse: 1.5173, wmape: 0.1478
+step 2, mae: 1.5708, rmse: 2.4730, wmape: 0.2326
+step 3, mae: 2.0010, rmse: 3.1966, wmape: 0.2945
+step 4, mae: 2.2623, rmse: 3.6910, wmape: 0.3305
+average, mae: 1.7014, rmse: 2.8320, wmape: 0.2511
+[EarlyStop] no improvement for 1/15 epochs
+epoch 53, lr 0.000250, loss 1.4205, time 10.0 sec
+step 1, mae: 0.9785, rmse: 1.5051, wmape: 0.1458
+step 2, mae: 1.5733, rmse: 2.4848, wmape: 0.2329
+step 3, mae: 1.9963, rmse: 3.2140, wmape: 0.2938
+step 4, mae: 2.2748, rmse: 3.7284, wmape: 0.3323
+average, mae: 1.7006, rmse: 2.8498, wmape: 0.2510
+[EarlyStop] no improvement for 2/15 epochs
+epoch 54, lr 0.000250, loss 1.4208, time 10.8 sec
+step 1, mae: 1.0039, rmse: 1.5265, wmape: 0.1496
+step 2, mae: 1.5892, rmse: 2.4986, wmape: 0.2353
+step 3, mae: 2.0066, rmse: 3.2234, wmape: 0.2953
+step 4, mae: 2.2757, rmse: 3.7318, wmape: 0.3324
+average, mae: 1.7138, rmse: 2.8594, wmape: 0.2529
+[EarlyStop] no improvement for 3/15 epochs
+epoch 55, lr 0.000250, loss 1.4091, time 10.6 sec
+step 1, mae: 0.9723, rmse: 1.5106, wmape: 0.1449
+step 2, mae: 1.5675, rmse: 2.4812, wmape: 0.2321
+step 3, mae: 1.9945, rmse: 3.2101, wmape: 0.2935
+step 4, mae: 2.2664, rmse: 3.7177, wmape: 0.3311
+average, mae: 1.6951, rmse: 2.8452, wmape: 0.2502
+epoch 56, lr 0.000250, loss 1.4029, time 10.9 sec
+step 1, mae: 0.9934, rmse: 1.5184, wmape: 0.1481
+step 2, mae: 1.5918, rmse: 2.5033, wmape: 0.2357
+step 3, mae: 2.0102, rmse: 3.2312, wmape: 0.2958
+step 4, mae: 2.2859, rmse: 3.7455, wmape: 0.3339
+average, mae: 1.7153, rmse: 2.8660, wmape: 0.2532
+[EarlyStop] no improvement for 1/15 epochs
+epoch 57, lr 0.000250, loss 1.3996, time 9.9 sec
+step 1, mae: 0.9816, rmse: 1.5220, wmape: 0.1463
+step 2, mae: 1.5879, rmse: 2.5103, wmape: 0.2351
+step 3, mae: 2.0175, rmse: 3.2541, wmape: 0.2969
+step 4, mae: 2.3130, rmse: 3.7960, wmape: 0.3379
+average, mae: 1.7197, rmse: 2.8907, wmape: 0.2538
+[EarlyStop] no improvement for 2/15 epochs
+epoch 58, lr 0.000250, loss 1.4029, time 10.5 sec
+step 1, mae: 0.9801, rmse: 1.5264, wmape: 0.1461
+step 2, mae: 1.5703, rmse: 2.4870, wmape: 0.2325
+step 3, mae: 2.0006, rmse: 3.2358, wmape: 0.2944
+step 4, mae: 2.2810, rmse: 3.7624, wmape: 0.3332
+average, mae: 1.7029, rmse: 2.8702, wmape: 0.2513
+[EarlyStop] no improvement for 3/15 epochs
+epoch 59, lr 0.000250, loss 1.4031, time 10.4 sec
+step 1, mae: 0.9857, rmse: 1.5203, wmape: 0.1469
+step 2, mae: 1.5927, rmse: 2.5110, wmape: 0.2358
+step 3, mae: 2.0223, rmse: 3.2652, wmape: 0.2976
+step 4, mae: 2.3173, rmse: 3.8211, wmape: 0.3385
+average, mae: 1.7243, rmse: 2.9019, wmape: 0.2545
+[EarlyStop] no improvement for 4/15 epochs
+epoch 60, lr 0.000250, loss 1.3937, time 10.5 sec
+step 1, mae: 0.9943, rmse: 1.5295, wmape: 0.1482
+step 2, mae: 1.5999, rmse: 2.5187, wmape: 0.2369
+step 3, mae: 2.0294, rmse: 3.2727, wmape: 0.2986
+step 4, mae: 2.3080, rmse: 3.7955, wmape: 0.3371
+average, mae: 1.7277, rmse: 2.8986, wmape: 0.2550
+[EarlyStop] no improvement for 5/15 epochs
+epoch 61, lr 0.000250, loss 1.4001, time 10.7 sec
+step 1, mae: 0.9832, rmse: 1.5178, wmape: 0.1465
+step 2, mae: 1.5922, rmse: 2.5050, wmape: 0.2357
+step 3, mae: 2.0207, rmse: 3.2504, wmape: 0.2974
+step 4, mae: 2.3002, rmse: 3.7954, wmape: 0.3360
+average, mae: 1.7189, rmse: 2.8878, wmape: 0.2537
+[EarlyStop] no improvement for 6/15 epochs
+epoch 62, lr 0.000250, loss 1.3992, time 10.4 sec
+step 1, mae: 0.9797, rmse: 1.5134, wmape: 0.1460
+step 2, mae: 1.5892, rmse: 2.5140, wmape: 0.2353
+step 3, mae: 2.0207, rmse: 3.2722, wmape: 0.2974
+step 4, mae: 2.3078, rmse: 3.8159, wmape: 0.3371
+average, mae: 1.7191, rmse: 2.9019, wmape: 0.2537
+[EarlyStop] no improvement for 7/15 epochs
+epoch 63, lr 0.000250, loss 1.4092, time 10.8 sec
+step 1, mae: 0.9724, rmse: 1.4987, wmape: 0.1449
+step 2, mae: 1.5659, rmse: 2.4674, wmape: 0.2318
+step 3, mae: 1.9914, rmse: 3.1944, wmape: 0.2930
+step 4, mae: 2.2590, rmse: 3.7087, wmape: 0.3300
+average, mae: 1.6921, rmse: 2.8333, wmape: 0.2497
+epoch 64, lr 0.000250, loss 1.3965, time 10.7 sec
+step 1, mae: 1.0174, rmse: 1.5541, wmape: 0.1516
+step 2, mae: 1.6060, rmse: 2.5423, wmape: 0.2378
+step 3, mae: 2.0238, rmse: 3.2770, wmape: 0.2978
+step 4, mae: 2.3097, rmse: 3.8132, wmape: 0.3374
+average, mae: 1.7341, rmse: 2.9140, wmape: 0.2559
+[EarlyStop] no improvement for 1/15 epochs
+epoch 65, lr 0.000250, loss 1.3876, time 10.6 sec
+step 1, mae: 0.9859, rmse: 1.5079, wmape: 0.1470
+step 2, mae: 1.5792, rmse: 2.4794, wmape: 0.2338
+step 3, mae: 2.0087, rmse: 3.2063, wmape: 0.2956
+step 4, mae: 2.2753, rmse: 3.7105, wmape: 0.3324
+average, mae: 1.7072, rmse: 2.8411, wmape: 0.2520
+[EarlyStop] no improvement for 2/15 epochs
+epoch 66, lr 0.000250, loss 1.3934, time 10.7 sec
+step 1, mae: 0.9867, rmse: 1.5157, wmape: 0.1471
+step 2, mae: 1.5928, rmse: 2.5089, wmape: 0.2358
+step 3, mae: 2.0150, rmse: 3.2360, wmape: 0.2965
+step 4, mae: 2.2815, rmse: 3.7378, wmape: 0.3333
+average, mae: 1.7139, rmse: 2.8657, wmape: 0.2530
+[EarlyStop] no improvement for 3/15 epochs
+epoch 67, lr 0.000250, loss 1.4004, time 10.2 sec
+step 1, mae: 0.9967, rmse: 1.5379, wmape: 0.1486
+step 2, mae: 1.6116, rmse: 2.5474, wmape: 0.2386
+step 3, mae: 2.0346, rmse: 3.2930, wmape: 0.2994
+step 4, mae: 2.3179, rmse: 3.8107, wmape: 0.3386
+average, mae: 1.7350, rmse: 2.9166, wmape: 0.2561
+[EarlyStop] no improvement for 4/15 epochs
+epoch 68, lr 0.000250, loss 1.3892, time 10.7 sec
+step 1, mae: 0.9706, rmse: 1.5011, wmape: 0.1447
+step 2, mae: 1.5764, rmse: 2.4888, wmape: 0.2334
+step 3, mae: 2.0015, rmse: 3.2174, wmape: 0.2945
+step 4, mae: 2.2728, rmse: 3.7384, wmape: 0.3320
+average, mae: 1.7002, rmse: 2.8544, wmape: 0.2509
+[EarlyStop] no improvement for 5/15 epochs
+epoch 69, lr 0.000250, loss 1.3913, time 10.5 sec
+step 1, mae: 0.9736, rmse: 1.5041, wmape: 0.1451
+step 2, mae: 1.5792, rmse: 2.4976, wmape: 0.2338
+step 3, mae: 1.9966, rmse: 3.2366, wmape: 0.2938
+step 4, mae: 2.2637, rmse: 3.7358, wmape: 0.3307
+average, mae: 1.6982, rmse: 2.8612, wmape: 0.2506
+[EarlyStop] no improvement for 6/15 epochs
+epoch 70, lr 0.000250, loss 1.3776, time 10.9 sec
+step 1, mae: 0.9735, rmse: 1.5056, wmape: 0.1451
+step 2, mae: 1.5787, rmse: 2.5020, wmape: 0.2337
+step 3, mae: 2.0058, rmse: 3.2461, wmape: 0.2952
+step 4, mae: 2.2785, rmse: 3.7529, wmape: 0.3328
+average, mae: 1.7040, rmse: 2.8706, wmape: 0.2515
+[EarlyStop] no improvement for 7/15 epochs
+epoch 71, lr 0.000250, loss 1.3783, time 10.9 sec
+step 1, mae: 0.9779, rmse: 1.5088, wmape: 0.1458
+step 2, mae: 1.5847, rmse: 2.5024, wmape: 0.2346
+step 3, mae: 2.0215, rmse: 3.2601, wmape: 0.2975
+step 4, mae: 2.3023, rmse: 3.7948, wmape: 0.3363
+average, mae: 1.7164, rmse: 2.8886, wmape: 0.2533
+[EarlyStop] no improvement for 8/15 epochs
+epoch 72, lr 0.000250, loss 1.3819, time 10.5 sec
+step 1, mae: 0.9703, rmse: 1.4988, wmape: 0.1446
+step 2, mae: 1.5830, rmse: 2.4909, wmape: 0.2344
+step 3, mae: 2.0097, rmse: 3.2385, wmape: 0.2957
+step 4, mae: 2.2903, rmse: 3.7592, wmape: 0.3346
+average, mae: 1.7081, rmse: 2.8671, wmape: 0.2521
+[EarlyStop] no improvement for 9/15 epochs
+epoch 73, lr 0.000250, loss 1.3656, time 9.8 sec
+step 1, mae: 0.9717, rmse: 1.4979, wmape: 0.1448
+step 2, mae: 1.5688, rmse: 2.4761, wmape: 0.2323
+step 3, mae: 2.0006, rmse: 3.2043, wmape: 0.2944
+step 4, mae: 2.2588, rmse: 3.7034, wmape: 0.3300
+average, mae: 1.6949, rmse: 2.8362, wmape: 0.2501
+[EarlyStop] no improvement for 10/15 epochs
+epoch 74, lr 0.000250, loss 1.3748, time 9.7 sec
+step 1, mae: 0.9832, rmse: 1.4983, wmape: 0.1465
+step 2, mae: 1.5899, rmse: 2.4935, wmape: 0.2354
+step 3, mae: 2.0208, rmse: 3.2514, wmape: 0.2974
+step 4, mae: 2.2924, rmse: 3.7537, wmape: 0.3349
+average, mae: 1.7164, rmse: 2.8695, wmape: 0.2533
+[EarlyStop] no improvement for 11/15 epochs
+epoch 75, lr 0.000250, loss 1.3720, time 10.4 sec
+step 1, mae: 0.9742, rmse: 1.5028, wmape: 0.1452
+step 2, mae: 1.5709, rmse: 2.4847, wmape: 0.2326
+step 3, mae: 2.0035, rmse: 3.2246, wmape: 0.2948
+step 4, mae: 2.2687, rmse: 3.7313, wmape: 0.3314
+average, mae: 1.6992, rmse: 2.8534, wmape: 0.2508
+[EarlyStop] no improvement for 12/15 epochs
+epoch 76, lr 0.000250, loss 1.3624, time 9.8 sec
+step 1, mae: 0.9787, rmse: 1.5153, wmape: 0.1459
+step 2, mae: 1.5754, rmse: 2.4907, wmape: 0.2333
+step 3, mae: 2.0134, rmse: 3.2288, wmape: 0.2963
+step 4, mae: 2.2731, rmse: 3.7351, wmape: 0.3321
+average, mae: 1.7050, rmse: 2.8588, wmape: 0.2516
+[EarlyStop] no improvement for 13/15 epochs
+epoch 77, lr 0.000250, loss 1.3687, time 11.0 sec
+step 1, mae: 0.9678, rmse: 1.4987, wmape: 0.1443
+step 2, mae: 1.5745, rmse: 2.5050, wmape: 0.2331
+step 3, mae: 2.0098, rmse: 3.2623, wmape: 0.2957
+step 4, mae: 2.2817, rmse: 3.7772, wmape: 0.3333
+average, mae: 1.7033, rmse: 2.8827, wmape: 0.2514
+[EarlyStop] no improvement for 14/15 epochs
+epoch 78, lr 0.000250, loss 1.3616, time 10.2 sec
+step 1, mae: 0.9701, rmse: 1.4985, wmape: 0.1446
+step 2, mae: 1.5804, rmse: 2.5057, wmape: 0.2340
+step 3, mae: 2.0150, rmse: 3.2651, wmape: 0.2965
+step 4, mae: 2.2896, rmse: 3.7752, wmape: 0.3345
+average, mae: 1.7086, rmse: 2.8830, wmape: 0.2522
+[EarlyStop] no improvement for 15/15 epochs
+[EarlyStop] stop at epoch 78, best epoch 63, best val_mae 1.692100
+Best epoch is: 63
+======================TEST MODE======================
+[Inference Latency] PatchSTG batch=1  : 84.95 ± 8.84 ms
+[Inference Latency] PatchSTG batch=16 : 511.14 ± 34.37 ms
+[Inference Latency] per-sample@16     : 31.95 ms
+step 1, mae: 1.0032, rmse: 1.5142, wmape: 0.1396
+step 2, mae: 1.6071, rmse: 2.5246, wmape: 0.2234
+step 3, mae: 2.0150, rmse: 3.2494, wmape: 0.2801
+step 4, mae: 2.2899, rmse: 3.7841, wmape: 0.3186
+average, mae: 1.7288, rmse: 2.8961, wmape: 0.2405
