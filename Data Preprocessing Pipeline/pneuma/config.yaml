@@ -1,0 +1,28 @@
+
+dataset: pneuma
+
+raw_data:
+  directory: data/raw/pneuma
+
+network:
+  center_lat: 37.9842575
+  center_lon: 23.7312745
+  radius_m: 1400
+  network_type: drive
+  metric_crs: EPSG:32618
+
+temporal:
+  frame_rate: 25
+  aggregation_seconds: 5
+
+features:
+  primary: average_vehicle_count
+
+road_selection:
+  method: intersection
+
+output:
+  directory: data/processed/pneuma
+  traffic_file: traffic.npz
+  adjacency_file: adjacency.csv
+  nodes_file: nodes.csv
