@@ -1,0 +1,25 @@
+dataset: ind
+
+raw_data:
+  directory: data/raw/ind
+
+temporal:
+  frame_rate: 25
+  aggregation_seconds: 4
+
+filtering:
+  remove_stationary_vehicles: true
+  stationary_movement_threshold: 1.0
+
+trajectory_correction:
+  endpoint_window_size: 10
+
+location:
+  location_id: 2
+
+output:
+  directory: data/processed/ind
+  traffic_file: traffic.npz
+  adjacency_file: adjacency.csv
+  nodes_file: nodes.csv
+  metadata_file: metadata.json
