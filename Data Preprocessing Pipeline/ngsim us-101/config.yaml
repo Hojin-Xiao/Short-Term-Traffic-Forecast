@@ -1,0 +1,16 @@
+dataset: NGSIM
+
+paths:
+  trajectory_files:
+    - "data/raw/ngsim/vehicle-trajectory-data/0750am-0805am/trajectories-0750am-0805am.csv"
+    - "data/raw/ngsim/vehicle-trajectory-data/0805am-0820am/trajectories-0805am-0820am.csv"
+    - "data/raw/ngsim/vehicle-trajectory-data/0820am-0835am/trajectories-0820am-0835am.csv"
+
+  output_dir: "data/processed/ngsim"
+
+preprocessing:
+  frame_rate: 10
+  aggregation_seconds: 3
+
+network:
+  num_segments: 9
