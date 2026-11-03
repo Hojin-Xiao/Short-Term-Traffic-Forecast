@@ -1,0 +1,12 @@
+dataset: I-24 MOTION
+
+paths:
+  raw_json: "data/raw/i24/11-24-2022/637f0d5f78f0cb97981425de__post4.json"
+  output_dir: "data/processed/i24"
+
+preprocessing:
+  time_scale: 100
+  aggregation_seconds: 8
+
+network:
+  num_segments: 30
